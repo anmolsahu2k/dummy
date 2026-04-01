@@ -1,0 +1,24 @@
+# Ignore dependency folders
+node_modules/
+vendor/
+
+# Ignore build outputs
+dist/
+build/
+out/
+*.exe
+*.dll
+
+# Ignore logs and temp files
+*.log
+tmp/
+temp/
+
+# Ignore version control and IDE config
+.git/
+.vscode/
+.idea/
+
+# Ignore lock files (they are huge text files)
+package-lock.json
+yarn.lock
